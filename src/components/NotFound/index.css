@@ -1,0 +1,11 @@
+/* Write your CSS here */
+.not-found-img {
+  height: 300px;
+  width: 300px;
+}
+.not-found-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}

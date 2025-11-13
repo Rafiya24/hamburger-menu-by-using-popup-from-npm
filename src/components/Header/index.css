@@ -1,0 +1,46 @@
+/* Write your CSS here */
+.header-container {
+  height: 30vh;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+.website-logo {
+  height: 50px;
+  width: 50px;
+}
+.trigger-icon {
+  height: 30px;
+  width: 30px;
+}
+.button {
+  height: 30px;
+  width: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.link-container {
+  height: 150px;
+  width: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.link {
+  display: flex;
+  justify-content: space-between;
+}
+.icon {
+  color: #616e7c;
+}
+.container {
+  position: fixed;
+  inset: 0;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
